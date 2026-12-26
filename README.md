@@ -40,3 +40,7 @@ A defense-in-depth AWS reference architecture for a three-tier application (Web,
 ## Deployment & Testing Notes
 - Provisioning NAT Gateways, Multi-AZ RDS, GuardDuty, and Config incurs ongoing charges; tear down lab resources after testing.
 - Test EventBridge + Lambda remediation in a dedicated sandbox account before enabling destructive containment actions.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
