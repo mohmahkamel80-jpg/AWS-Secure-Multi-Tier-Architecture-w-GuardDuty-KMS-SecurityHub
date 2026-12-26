@@ -2,7 +2,7 @@
 
 A defense-in-depth AWS reference architecture for a three-tier application (Web, App, Data) aligned with the **AWS Certified Solutions Architect – Associate (SAA-C03) Security domain** and the **AWS Well-Architected Framework (Security Pillar)**.
 
-![Architecture Overview](diagrams/architecture-overview.png)
+![Architecture Overview](architecture/architecture.png)
 
 > **Note:** Open `diagrams/architecture.drawio` in [draw.io / diagrams.net](https://app.diagrams.net/) to customize or export your own high-resolution PNG and save it as `diagrams/architecture-overview.png`.
 
