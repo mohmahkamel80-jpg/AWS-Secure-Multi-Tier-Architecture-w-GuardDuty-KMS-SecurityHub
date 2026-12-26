@@ -1,0 +1,20 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Terraform / Local state (if added later)
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+
+# Secrets / Local env
+.env
+*.pem
